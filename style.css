@@ -1,0 +1,202 @@
+body{
+    margin:0;
+    background-color:#f5f5f5;
+    color:#222;
+    font-family:Arial, sans-serif;
+}
+
+header{
+    background-color:#d8bfd8;
+    text-align:center;
+    padding:20px;
+}
+
+h1{
+    color:#5a3d5c;
+}
+
+nav{
+    margin-top:15px;
+}
+
+nav a{
+    color:#5a3d5c;
+    text-decoration:none;
+    margin:10px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ffffff;
+}
+
+main{
+    text-align:center;
+    padding:40px;
+}
+
+h2{
+    color:#7b4f80;
+}
+
+p{
+    font-size:18px;
+    line-height:1.6;
+}
+
+img{
+    display:block;
+    margin:20px auto;
+}
+
+.button{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 20px;
+    background-color:#b57edc;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+}
+
+.button:hover{
+    background-color:#9b59b6;
+}
+
+.links a{
+    display:inline-block;
+    margin:10px;
+    padding:12px 20px;
+    background-color:#d8bfd8;
+    color:#5a3d5c;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+.links a:hover{
+    background-color:#c7a7d1;
+}
+
+
+.artists-title{
+    text-align:center;
+    width:80%;
+    margin:auto;
+    margin-top:50px;
+}
+
+.artists-title h1{
+    font-size:60px;
+    color:#6b4b72;
+}
+
+.artists-title p{
+    font-size:20px;
+    line-height:1.8;
+    color:#4e3a52;
+}
+
+.artist-block{
+    width:85%;
+    margin:auto;
+    margin-top:70px;
+    margin-bottom:70px;
+    background-color:#f1e7f2;
+    border-radius:30px;
+    padding:30px;
+
+    display:flex;
+    align-items:center;
+    gap:40px;
+}
+
+.artist-block img{
+    width:550px;
+    border-radius:25px;}
+
+.artist-text h2{
+    font-size:45px;
+    color:#6b4b72;
+}
+
+
+.artist-text p{
+    font-size:22px;
+    line-height:1.7;
+    color:#444;
+}
+
+.artist-text a{
+    display:inline-block;
+    margin-top:20px;
+    margin-right:15px;
+    padding:12px 24px;
+
+    background-color:#d7b8dc;
+    color:#5c3f61;
+
+    text-decoration:none;
+    border-radius:12px;
+    font-weight:bold;
+}
+
+.artist-text a:hover{
+    background-color:#c7a3ce;
+}
+
+.artist-text{
+    max-width: 700px;
+}
+
+@media(max-width:900px){
+
+    header{
+        padding:20px;
+    }
+
+    nav{
+        display:flex;
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav a{
+        font-size:20px;
+    }
+
+    .artists-title h1{
+        font-size:40px;
+    }
+
+    .artists-title p{
+        font-size:18px;
+    }
+
+    .artist-block{
+        flex-direction:column;
+        text-align:center;
+        width:90%;
+        padding:20px;
+    }
+
+    .artist-block img{
+        width:100%;
+    }
+
+    .artist-text h2{
+        font-size:36px;
+    }
+
+    .artist-text p{
+        font-size:18px;
+    }
+
+    .artist-text a{
+        display:block;
+        margin:15px auto;
+        width:200px;
+    }
+
+}
